@@ -9,7 +9,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.35%",
-    "uptimeYear": "60.99%",
+    "uptimeYear": "61.17%",
     "time": 871,
     "timeDay": 1762,
     "timeWeek": 906,
@@ -70,7 +70,6 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
       "2026-07-29": 87,
       "2026-11-03": 283
     }
@@ -122,17 +121,17 @@
     "url": "https://in.spryr.me/admin",
     "icon": "https://in.spryr.me/images/favicon.svg",
     "slug": "yourls",
-    "status": "degraded",
-    "uptime": "99.62%",
-    "uptimeDay": "92.67%",
-    "uptimeWeek": "98.95%",
-    "uptimeMonth": "99.14%",
-    "uptimeYear": "99.58%",
-    "time": 667,
-    "timeDay": 5826,
-    "timeWeek": 1949,
-    "timeMonth": 2252,
-    "timeYear": 732,
+    "status": "up",
+    "uptime": "99.58%",
+    "uptimeDay": "73.99%",
+    "uptimeWeek": "96.28%",
+    "uptimeMonth": "98.53%",
+    "uptimeYear": "99.53%",
+    "time": 669,
+    "timeDay": 3649,
+    "timeWeek": 1890,
+    "timeMonth": 2228,
+    "timeYear": 735,
     "dailyMinutesDown": {
       "2025-12-16": 538,
       "2025-12-17": 432,
@@ -158,7 +157,8 @@
       "2026-05-20": 55,
       "2026-07-03": 199,
       "2026-11-03": 269,
-      "2026-12-02": 106
+      "2026-12-03": 19,
+      "2026-12-02": 356
     }
   },
   {
@@ -176,7 +176,7 @@
     "timeDay": 374,
     "timeWeek": 277,
     "timeMonth": 297,
-    "timeYear": 346,
+    "timeYear": 347,
     "dailyMinutesDown": {
       "2025-12-08": 17,
       "2025-12-16": 18,
@@ -289,7 +289,7 @@
     "timeDay": 592,
     "timeWeek": 551,
     "timeMonth": 529,
-    "timeYear": 596,
+    "timeYear": 597,
     "dailyMinutesDown": {
       "2025-12-08": 17,
       "2025-12-16": 17,
@@ -367,7 +367,7 @@
     "timeDay": 666,
     "timeWeek": 894,
     "timeMonth": 632,
-    "timeYear": 635,
+    "timeYear": 636,
     "dailyMinutesDown": {
       "2025-12-08": 16,
       "2025-12-16": 17,
@@ -439,7 +439,7 @@
     "timeDay": 518,
     "timeWeek": 457,
     "timeMonth": 542,
-    "timeYear": 650,
+    "timeYear": 651,
     "dailyMinutesDown": {
       "2025-12-08": 16,
       "2025-12-16": 16,
@@ -511,7 +511,7 @@
     "timeDay": 2033,
     "timeWeek": 1050,
     "timeMonth": 960,
-    "timeYear": 854,
+    "timeYear": 855,
     "dailyMinutesDown": {
       "2025-12-16": 636,
       "2025-12-17": 432,
@@ -591,7 +591,7 @@
     "timeDay": 4002,
     "timeWeek": 1321,
     "timeMonth": 2922,
-    "timeYear": 851,
+    "timeYear": 852,
     "dailyMinutesDown": {
       "2025-12-16": 648,
       "2025-12-17": 432,
